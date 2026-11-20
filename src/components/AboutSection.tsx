@@ -5,13 +5,13 @@ const AboutSection = () => (
       <span>## 👋 About Me</span>
     </h2>
     <div className="bg-[#181818] text-foreground rounded-lg font-mono p-6 border border-[#222] text-[1rem] leading-relaxed shadow-lg">
-    Skilled and self-motivated Software Engineer with nearly 3 years of experience in designing and developing robust PHP Laravel-based back-end services and server-side logic. Proficient in Vue.js for dynamic front-end interfaces and Flutter for cross-platform mobile applications. Currently leading two teams of junior developers at Parallax Technologies (Pvt) Ltd, delivering high-quality, user-centric software solutions.
+    Skilled and self-motivated Software Engineer with over 4 years of experience in designing and developing robust PHP Laravel-based back-end services and server-side logic. Proficient in Vue.js & Angular Js for dynamic front-end interfaces and Flutter for cross-platform mobile applications. Currently shipping enterprise grade solutions to GCC market via OSOS Tech, delivering high-quality, user-centric software solutions.
     <br /><br />
     Experienced in integrating third-party APIs, conducting performance optimization, and ensuring responsive design across web and mobile platforms. Strong in software debugging and producing clean, maintainable code with proper documentation.
     <br /><br />
     Demonstrates strong collaboration and teamwork, with proven adaptability in fast-paced environments. Recognized for attention to detail, effective time management, and problem-solving. Actively involved in code reviews, mentoring, and technical hiring processes.
     <br /><br />
-    Currently expanding expertise in DevOps practices and prompt engineering to strengthen automation of developments, scalability, and AI-driven development workflows.
+    Currently expanding expertise in DevOps practices and context driven engineering to strengthen automation of developments, scalability, and AI-driven development workflows.
     </div>
   </section>
 );
