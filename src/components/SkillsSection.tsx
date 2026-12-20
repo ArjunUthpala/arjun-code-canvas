@@ -29,6 +29,7 @@ const skills = {
   "Frameworks": [
     "Laravel",
     "Vue.js",
+    "Angular",
     "Flutter"
   ],
   "AI": [
