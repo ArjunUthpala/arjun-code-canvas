@@ -29,20 +29,25 @@ const skills = {
   "Frameworks": [
     "Laravel",
     "Vue.js",
+    "Angular",
     "Flutter"
   ],
   "AI": [
     "ChatGPT",
+    "Cursor",
+    "Claude",
     "Github Copilot",
     "Google Gemini",
     "Loveable"
   ],
   "Cloud Services": [
     "Azure",
-    "Huawei"
+    "Huawei",
+    "Cloudflare"
   ],
   "Tools": [
     "Github",
+    "GitLab",
     "Github Actions",
     "Termius",
     "Jenkins",
@@ -55,6 +60,7 @@ const skills = {
   "Database": [
     "MySQL",
     "MSSQL",
+    "PostgreSQL",
     "Firestore"
   ]
 };

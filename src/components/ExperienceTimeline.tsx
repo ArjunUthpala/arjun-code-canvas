@@ -1,12 +1,29 @@
 import React, { useState } from "react";
 const experiences = [
   {
+    title: "Software Engineer — OSOS (Contract)",
+    period: "Nov 2025 - Present · Sri Lanka · Hybrid",
+    bullets: [
+      "Worked across vehicle and machinery maintenance, property management, and club management domains.",
+      "Focused on depth-wise engineering across the product stack.",
+      "Upgraded Laravel from 7 to 13 and Angular from 13 to 22.",
+      "Set up Laravel Horizon and Pulse monitoring, and VictoriaLogs.",
+      "Strengthened end-to-end application security.",
+      "Added Arabic language support and right-to-left (RTL) layouts.",
+      "Dockerized local development environments.",
+      "Migrated queues to Redis.",
+    ],
+  },
+  {
     title: "Software Engineer — Parallax Technologies",
-    period: "Jan 2024 - Present",
+    period: "Jan 2024 - Nov 2025",
     bullets: [
       "Led two dev teams",
       "Managed production releases @ Curfox",
       "Automated agile processes with AI",
+      "Directly reported to management",
+      "Optimized night operations efficiency by 30% with a sorting solution",
+      "Automated the whole CI/CD pipeline for production and staging",
     ],
   },
   {

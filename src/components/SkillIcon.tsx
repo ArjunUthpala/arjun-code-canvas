@@ -28,6 +28,7 @@ type SkillIconProps = {
 const iconMap: Record<string, React.ReactNode> = {
   // Tools
   Github: <Github size={15} className="inline mr-1 align-[-2px]" />,
+  GitLab: <GitBranch size={15} className="inline mr-1 align-[-2px]" />,
   "Github Actions": <GitBranch size={15} className="inline mr-1 align-[-2px]" />,
   Jenkins: <Hammer size={15} className="inline mr-1 align-[-2px]" />,
   Postman: <Send size={15} className="inline mr-1 align-[-2px]" />,
@@ -39,9 +40,11 @@ const iconMap: Record<string, React.ReactNode> = {
   // Cloud
   Azure: <Cloud size={15} className="inline mr-1 align-[-2px]" />,
   Huawei: <Cloud size={15} className="inline mr-1 align-[-2px]" />,
+  Cloudflare: <Cloud size={15} className="inline mr-1 align-[-2px]" />,
   // Databases
   MySQL: <Database size={15} className="inline mr-1 align-[-2px]" />,
   MSSQL: <Database size={15} className="inline mr-1 align-[-2px]" />,
+  PostgreSQL: <Database size={15} className="inline mr-1 align-[-2px]" />,
   Firestore: <Database size={15} className="inline mr-1 align-[-2px]" />,
   // Frameworks/languages (for example purposes, map to generic icons)
   Laravel: <Layers size={15} className="inline mr-1 align-[-2px]" />,
