@@ -21,6 +21,9 @@ const experiences = [
       "Led two dev teams",
       "Managed production releases @ Curfox",
       "Automated agile processes with AI",
+      "Directly reported to management",
+      "Optimized night operations efficiency by 30% with a sorting solution",
+      "Automated the whole CI/CD pipeline for production and staging",
     ],
   },
   {
